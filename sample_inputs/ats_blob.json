@@ -1,0 +1,52 @@
+[
+  {
+    "applicant_name": "Aditya Rao",
+    "contact_email": "aditya.rao99@gmail.com",
+    "contact_phone": "919876543210",
+    "org": "Infosys",
+    "role": "Software Engineer",
+    "location_city": "Bengaluru",
+    "location_country": "IN",
+    "linkedin_url": "https://linkedin.com/in/adityarao",
+    "github_url": "https://github.com/torvalds",
+    "skills_raw": "Python, JavaScript, React, MongoDB, REST APIs",
+    "work_history": [
+      {
+        "employer": "Infosys",
+        "position": "Software Engineer",
+        "from": "2024-07",
+        "to": null
+      },
+      {
+        "employer": "CodeNation Labs",
+        "position": "Intern - Full Stack",
+        "from": "2023-12",
+        "to": "2024-06"
+      }
+    ],
+    "education_history": [
+      {
+        "school": "Siliguri Institute of Technology",
+        "degree": "B.Tech",
+        "major": "Computer Science",
+        "grad_year": 2024
+      }
+    ],
+    "summary": "Full-stack developer with 1.5+ years building backend APIs and React frontends."
+  },
+  {
+    "applicant_name": "Sneha Verma",
+    "contact_email": "sneha.verma@outlook.com",
+    "contact_phone": "",
+    "org": "Zoho",
+    "role": "Data Analyst",
+    "location_city": "Chennai",
+    "location_country": "IN",
+    "linkedin_url": "",
+    "github_url": "",
+    "skills_raw": "Python, SQL, Excel, Power BI, Machine Learning",
+    "work_history": [],
+    "education_history": [],
+    "summary": ""
+  }
+]

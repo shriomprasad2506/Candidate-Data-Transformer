@@ -1,0 +1,392 @@
+[
+  {
+    "candidate_id": "cand_f1f2969e4694",
+    "full_name": "Aditya Rao",
+    "emails": [
+      "aditya.rao99@gmail.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": {
+      "city": "Bengaluru",
+      "region": null,
+      "country": "IN"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/adityarao",
+      "github": "https://github.com/torvalds",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Full-stack developer with 1.5+ years building backend APIs and React frontends.",
+    "years_experience": 5,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "MongoDB",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "REST APIs",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "confidence": 0.7,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Express.Js",
+        "confidence": 0.7,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.7,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "CodeNation Labs",
+        "title": "Intern - Full Stack",
+        "start": "2023-12",
+        "end": "2024-06",
+        "summary": null
+      },
+      {
+        "company": "Infosys",
+        "title": "Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "Siliguri Institute of Technology",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "end_year": 2024
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "skills",
+        "source": "merged:ats_json+recruiter_csv+recruiter_notes",
+        "method": "union_merge"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "education",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      }
+    ],
+    "overall_confidence": 1.0
+  },
+  {
+    "candidate_id": "cand_e107154b4493",
+    "full_name": "Priya Nair",
+    "emails": [
+      "priya.nair@yahoo.com"
+    ],
+    "phones": [
+      "+919876543211"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": 3,
+    "skills": [
+      {
+        "name": "React",
+        "confidence": 0.7,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Vue",
+        "confidence": 0.7,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.7,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.7,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "CSS",
+        "confidence": 0.7,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "TCS",
+        "title": "Senior Developer",
+        "start": null,
+        "end": null,
+        "summary": null
+      },
+      {
+        "company": "TCS",
+        "title": null,
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "skills",
+        "source": "merged:recruiter_csv+recruiter_notes",
+        "method": "union_merge"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "highest_trust_wins"
+      }
+    ],
+    "overall_confidence": 0.64
+  },
+  {
+    "candidate_id": "cand_8f482a7f0949",
+    "full_name": "Karan",
+    "emails": [],
+    "phones": [
+      "+919999999999"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "highest_trust_wins"
+      }
+    ],
+    "overall_confidence": 0.29
+  },
+  {
+    "candidate_id": "cand_49c99663a374",
+    "full_name": "Sneha Verma",
+    "emails": [
+      "sneha.verma@outlook.com"
+    ],
+    "phones": [
+      "+918899011223"
+    ],
+    "location": {
+      "city": "Chennai",
+      "region": null,
+      "country": "IN"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Excel",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Power Bi",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Machine Learning",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Zoho",
+        "title": "Data Analyst",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      },
+      {
+        "field": "skills",
+        "source": "merged:ats_json+recruiter_csv",
+        "method": "union_merge"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json",
+        "method": "highest_trust_wins"
+      }
+    ],
+    "overall_confidence": 0.71
+  }
+]

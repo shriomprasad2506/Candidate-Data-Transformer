@@ -1,0 +1,120 @@
+[
+  {
+    "full_name": "Aditya Rao",
+    "primary_email": "aditya.rao99@gmail.com",
+    "phone": "+919876543210",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "MongoDB",
+      "REST APIs",
+      "Node.js",
+      "Express.Js",
+      "Docker"
+    ],
+    "location": {
+      "city": "Bengaluru",
+      "region": null,
+      "country": "IN"
+    },
+    "experience": [
+      {
+        "company": "CodeNation Labs",
+        "title": "Intern - Full Stack",
+        "start": "2023-12",
+        "end": "2024-06",
+        "summary": null
+      },
+      {
+        "company": "Infosys",
+        "title": "Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "Siliguri Institute of Technology",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "end_year": 2024
+      }
+    ],
+    "candidate_id": "cand_f1f2969e4694",
+    "overall_confidence": 1.0
+  },
+  {
+    "full_name": "Priya Nair",
+    "primary_email": "priya.nair@yahoo.com",
+    "phone": "+919876543211",
+    "skills": [
+      "React",
+      "Vue",
+      "JavaScript",
+      "TypeScript",
+      "CSS"
+    ],
+    "location": null,
+    "experience": [
+      {
+        "company": "TCS",
+        "title": "Senior Developer",
+        "start": null,
+        "end": null,
+        "summary": null
+      },
+      {
+        "company": "TCS",
+        "title": null,
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "candidate_id": "cand_e107154b4493",
+    "overall_confidence": 0.64
+  },
+  {
+    "full_name": "Karan",
+    "primary_email": null,
+    "phone": "+919999999999",
+    "skills": null,
+    "location": null,
+    "experience": null,
+    "education": null,
+    "candidate_id": "cand_8f482a7f0949",
+    "overall_confidence": 0.29
+  },
+  {
+    "full_name": "Sneha Verma",
+    "primary_email": "sneha.verma@outlook.com",
+    "phone": "+918899011223",
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power Bi",
+      "Machine Learning"
+    ],
+    "location": {
+      "city": "Chennai",
+      "region": null,
+      "country": "IN"
+    },
+    "experience": [
+      {
+        "company": "Zoho",
+        "title": "Data Analyst",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "candidate_id": "cand_49c99663a374",
+    "overall_confidence": 0.71
+  }
+]

@@ -1,0 +1,14 @@
+Candidate: Aditya Rao
+Email: aditya.rao99@gmail.com
+Phone: +91 98765 43210
+Note: Solid backend skills, comfortable with Node.js and Express too even though it's not on his resume. 1.5 years experience. Good communicator, would be a strong hire.
+Skills mentioned: Python, Node.js, Express.js, Docker, REST APIs
+LinkedIn: https://linkedin.com/in/adityarao
+GitHub: https://github.com/torvalds
+
+---
+
+Candidate: Priya Nair
+Email: priya.nair@yahoo.com
+Note: Frontend heavy profile. React, some Vue exposure from a side project. 3 years experience. Currently at TCS.
+Skills mentioned: React, Vue, JavaScript, TypeScript, CSS
